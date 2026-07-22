@@ -1,6 +1,6 @@
 # 📊 E-Commerce Sales Dashboard | Power BI
 
-## 📌 Project Overview
+##  Project Overview
 
 This project demonstrates an end-to-end Business Intelligence solution built using **SQL Server** and **Power BI**. The objective was to transform raw e-commerce sales data into meaningful business insights through data cleaning, SQL analysis, data modeling, DAX calculations, and interactive dashboards.
 
@@ -8,7 +8,7 @@ The project follows the complete data analytics lifecycle—from preparing raw d
 
 ---
 
-## 🎯 Business Problem
+## Business Problem
 
 E-commerce businesses generate large volumes of transactional data every day. Without proper analysis, it becomes difficult to identify sales trends, customer behavior, product performance, and the factors driving revenue.
 
@@ -22,7 +22,7 @@ This dashboard provides management with an interactive reporting solution to:
 
 ---
 
-## 🛠️ Tools & Technologies
+##  Tools & Technologies
 
 - Microsoft SQL Server
 - Power BI Desktop
@@ -32,7 +32,7 @@ This dashboard provides management with an interactive reporting solution to:
 
 ---
 
-## 📂 Project Workflow
+##  Project Workflow
 
 ### 1. Data Collection
 - Imported raw e-commerce sales dataset.
@@ -69,7 +69,7 @@ Created:
 
 # 📊 Dashboard Pages
 
-## 1️⃣ Executive Dashboard
+##  Executive Dashboard
 
 Provides a high-level overview of business performance.
 
@@ -90,7 +90,7 @@ Provides a high-level overview of business performance.
 
 ---
 
-## 2️⃣ Customer Analysis Dashboard
+## Customer Analysis Dashboard
 
 Focuses on customer purchasing behavior.
 
@@ -105,7 +105,7 @@ Focuses on customer purchasing behavior.
 
 ---
 
-## 3️⃣ Product Analysis Dashboard
+## Product Analysis Dashboard
 
 Analyzes product performance.
 
@@ -119,7 +119,7 @@ Analyzes product performance.
 
 ---
 
-## 4️⃣ Root Cause Analysis Dashboard
+## 4️ Root Cause Analysis Dashboard
 
 Identifies factors affecting business performance.
 
@@ -132,7 +132,7 @@ Identifies factors affecting business performance.
 
 ---
 
-# 📈 Key Performance Indicators (KPIs)
+# Key Performance Indicators (KPIs)
 
 - Total Revenue
 - Total Orders
@@ -146,7 +146,7 @@ Identifies factors affecting business performance.
 
 ---
 
-# 💡 Key Business Insights
+#  Key Business Insights
 
 - Electronics generated the highest revenue.
 - Revenue increased significantly during the final months of the year.
@@ -160,30 +160,30 @@ Identifies factors affecting business performance.
 # 📸 Dashboard Preview
 
 ## Executive Dashboard
-
-*(Insert Screenshot Here)*
+<img width="1048" height="741" alt="executive dashboard" src="https://github.com/user-attachments/assets/7040f48b-1c4d-4c2a-bb7b-08dfae3359da" />
 
 ---
 
 ## Customer Analysis Dashboard
 
-*(Insert Screenshot Here)*
+<img width="1160" height="652" alt="customer analysis dashboard ss" src="https://github.com/user-attachments/assets/1500a082-5da2-48a3-b1eb-b019eb21bdf4" />
 
 ---
 
 ## Product Analysis Dashboard
 
-*(Insert Screenshot Here)*
+<img width="1162" height="646" alt="product analysis" src="https://github.com/user-attachments/assets/f0d7201f-42f3-4067-bb31-3f798c6f79d0" />
+
 
 ---
 
 ## Root Cause Analysis Dashboard
 
-*(Insert Screenshot Here)*
+<img width="1151" height="645" alt="Root cause analysis" src="https://github.com/user-attachments/assets/05e64bc9-deec-408f-8d92-8e56301d5f08" />
 
 ---
 
-# 📁 Repository Structure
+# Repository Structure
 
 ```
 power-bi-ecommerce-sales-dashboard/
@@ -199,7 +199,7 @@ power-bi-ecommerce-sales-dashboard/
 
 ---
 
-# 🚀 Skills Demonstrated
+#  Skills Demonstrated
 
 - SQL Data Cleaning
 - SQL Data Analysis
@@ -215,18 +215,7 @@ power-bi-ecommerce-sales-dashboard/
 
 ---
 
-# 🔮 Future Improvements
-
-- Sales Forecasting
-- Customer Segmentation (RFM Analysis)
-- Profit Margin Dashboard
-- Drill-through Reports
-- AI-powered Insights
-- Real-time Data Integration
-
----
-
-# 👨‍💻 Author
+# Author
 
 **Rohit kumar**
 
